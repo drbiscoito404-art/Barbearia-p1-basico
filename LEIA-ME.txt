@@ -1,0 +1,9 @@
+BARBEARIA — PORTFÓLIO
+1. Abra o index.html no navegador para visualizar.
+2. Edite [NOME DA BARBEARIA], endereço, telefone, Instagram e horários no index.html.
+3. Edite os preços ilustrativos na seção Serviços.
+4. No script.js, troque 5500000000000 pelo WhatsApp real (55 + DDD + número, somente números).
+5. Substitua as imagens da galeria por fotos reais dos cortes e do espaço.
+6. Publique a pasta em GitHub Pages, Netlify ou outro serviço de hospedagem estática.
+
+O site é responsivo e usa HTML, CSS e JavaScript puros.
